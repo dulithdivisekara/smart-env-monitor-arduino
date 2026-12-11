@@ -13,4 +13,4 @@
 
 ## Reporting Issues
 
-If you discover a firmware bug, electrical hazard in the schematic, or security concern, please open an issue on GitHub or contact `dulithmdivisekara@gmail.com`.
+If you discover a firmware bug, electrical hazard in the schematic, or security concern, please open an issue on GitHub or contact `contact@dulith.me`.
