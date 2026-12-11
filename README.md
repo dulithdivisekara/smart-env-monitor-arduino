@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://www.tinkercad.com/things/ak4nGs7eAWY" target="_blank" rel="noopener noreferrer">
+    <img src="assets/logo.png" width="120" alt="Smart Environmental Monitoring & Automation Logo" />
+  </a>
+</p>
+
 <h1 align="center">Smart Environmental Monitoring &amp; Automation System</h1>
 
 <p align="center">
